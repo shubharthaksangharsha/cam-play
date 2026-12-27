@@ -1,0 +1,10 @@
+#!/bin/bash
+# Open Cam Play overlay, or run the JSON API.
+#   cam-play
+#   cam-play api get
+#   cam-play api set '{"device":"/dev/video0","controls":{"zoom_absolute":200}}'
+APP_DIR="$(cd "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")/.." && pwd)"
+if [[ $# -eq 0 ]]; then
+  exec omarchy-shell shell summon cam.play '{}'
+fi
+exec python3 "$APP_DIR/cam_play.py" "$@"

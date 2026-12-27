@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "cam.play",
+  "name": "Cam Play",
+  "version": "1.0.0",
+  "author": "Shubharthak Sangharsha",
+  "license": "MIT",
+  "homepage": "https://github.com/shubharthaksangharsha/cam-play",
+  "description": "Live global V4L2 camera controls (zoom, pan, tilt, exposure, focus, color) with real-time preview.",
+  "kinds": ["overlay"],
+  "keepLoaded": true,
+  "entryPoints": {
+    "overlay": "CamPlay.qml"
+  }
+}
